@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <h1> Students Form</h1>
+</head>
+<body>
+    <form name="Students Form" onsubmit="return validateForm()">
+        Name: <input type="text" name="Sname">
+        <input type="submit" value="submit"><br>
+    
+        Guardians Phone: <input type="text" name="phone">
+        <input type="submit" value="submit">
+        <p>Enter your Gurdians phone no. and click ok</p>
+    
+        <p> Number Should contain conuntry Code and last 11 digits</p>
+        <p id="result"></p>
+
+        Age: <input type="number" name="Age">
+        <input type="submit" value="submit">
+        <p>Fill in your Age</p><br>
+
+        Religion: <input type="text" name="Religion">
+        <input type="submit" value="submit"><br>
+
+        DOB: <input type="number" name="DOB">
+        <input type="submit" value="submit"><br>
+
+        Guardians Occupation: <input type="text" name="Occupation">
+        <input type="submit" value="submit">
+        <p>Guardians Occupation Must be added</p>
+    </form>
+    
+    
+    <p id="Students1"></p>
+    <p id="Students"></p>
+    
+    <script>
+        function validateForm() {
+            var F = document.forms["Students Form"]["Sname"].
+                value;
+            if (F == "") {
+                alert(" Students Name must be filled must be filled");
+                return false;
+            }
+        }
+    </script>
+    <script>
+        function validateForm() {
+            var P = document.forms["Student Form"]["phone"].
+                value;
+            if (P == "") {
+                alert("Phone NO must be filled");
+                return false;
+            }
+        }
+        </script>
+        <script>
+            function validateForm() {
+                var Q = document.forms["Student Form"]["Occupation"].
+                value;
+                if (Q == ""){
+                    alert("Guardians Occupation must be filled");
+                    return false;
+                }
+            }
+        </script>
+    
+
+</body>
+</html>
